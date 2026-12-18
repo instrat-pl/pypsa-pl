@@ -1,14 +1,25 @@
+"""Download input data tables from Google Sheets.
+
+Requires the ``gspread`` package (install with ``uv add gspread``) and
+Google Sheets API credentials configured for your account.  The URLs
+below point to the project's internal spreadsheets — replace them with
+your own if you maintain a separate dataset.
+"""
+
 import logging
+
 import gspread
 import pandas as pd
 
-from pypsa_pl.config import data_dir
+from pypsa_pl.config import SimulationConfig, configure_logging
+
+logger = logging.getLogger(__name__)
 
 
 def gsheet_to_df(url, sheet_name):
     gc = gspread.oauth()
     gs = gc.open_by_url(url)
-    logging.info(f'Downloading sheet {sheet_name} from "{gs.title}"')
+    logger.info(f'Downloading table {sheet_name} from "{gs.title}"')
     ws = gs.worksheet(sheet_name)
     df = pd.DataFrame(ws.get_all_records())
     df = df.replace("", pd.NA)
@@ -22,55 +33,51 @@ def ignore_commented_rows_columns(df):
     return df
 
 
-# Public google sheet URLs
+# Private google sheet URLs
 urls = {
-    "technology_carrier_definitions": "https://docs.google.com/spreadsheets/d/1oM4T3LirR-XGO1fQ_KhiuQXW8t3I4AKj8q0n8P0s-aE",
-    "technology_cost_data": "https://docs.google.com/spreadsheets/d/1P-CGOaUUJt3J-6DfelAx5ilRSy0r2gCyJp_ZeHu1wbI",
-    "installed_capacity": "https://docs.google.com/spreadsheets/d/1fwosQK76x_FoXRSI6tphexjMchXSIX0NqAfHNCDI_BA",
-    "annual_energy_flows": "https://docs.google.com/spreadsheets/d/1OWm53wIPTVJf0PGUrUxhjpzfVJgyMhwdBLg5cuRzvZY",
-    "capacity_utilisation": "https://docs.google.com/spreadsheets/d/1OTZmzscUlB6uxuaWvN5Et1qpixFMubnh2m4-qbZD7rk",
-    "capacity_addition_potentials": "https://docs.google.com/spreadsheets/d/1z2pfJ6VwmjsgGgChJexISJZ-OYlrVllMUe1Q14Y5eR0",
+    "technology_carrier_definitions": "https://docs.google.com/spreadsheets/d/1X_Zr7vN87JLJYv_OutIFNQQ3QpqqkErsZW8yxXY87eg",
+    "technology_data": "https://docs.google.com/spreadsheets/d/1rd5f3ULjuL_JrLCon7iF1G9DwszwlWzMesJyoec35wg",
+    "fuel_data": "https://docs.google.com/spreadsheets/d/17Iuec_Bv-Pzp46oXFE75nENyf9hQZ_-ZF0bjbEgR8uY",
+    # "installed_capacity": "https://docs.google.com/spreadsheets/d/1Dqpq5Dql_KRqH5qjiybirabdAQ2Fyr5Y_kOyvvs3r9E",
+    "installed_capacity": "https://docs.google.com/spreadsheets/d/1QLbZG4sZZoGiM34BHU9RO-CRWdecxE285wR95w7h-tg",
+    "capacity_addition_potentials": "https://docs.google.com/spreadsheets/d/1ORVVpnAnjigfRNSUdcmGVPgzkCxQA5VU4R_eLImOeTs",
+    "annual_energy_volumes": "https://docs.google.com/spreadsheets/d/1GtZNxzg8Ziczvgss9B-VItJznqv_4XfVHE1TfsYdLDA",
 }
 
 
-def download_input_data():
-    # Uncomment needed datasets
-    for name, variant in [
-        # # *** technology_carrier_definitions
-        # ("technology_carrier_definitions", "full"),
-        # # *** technology_cost_data
-        # ("technology_cost_data", "instrat_2025"),
-        # # *** installed_capacity
-        # ("installed_capacity", "historical_totals"),
-        # ("installed_capacity", "historical_totals_voivodeships"),
-        # ("installed_capacity", "transmission_grid_voivodeships"),
-        # ("installed_capacity", "historical+instrat_projection"),
-        # ("installed_capacity", "historical+instrat_projection_voivodeships"),
-        # ("installed_capacity", "neighbours"),
-        # ("installed_capacity", "interconnectors"),
-        # ("installed_capacity", "interconnectors_voivodeships"),
-        # # *** annual_energy_flows
-        # ("annual_energy_flows", "historical"),
-        # ("annual_energy_flows", "historical_voivodeships"),
-        # ("annual_energy_flows", "instrat_projection"),
-        # ("annual_energy_flows", "instrat_projection_voivodeships"),
-        # ("annual_energy_flows", "constraints"),
-        # ("annual_energy_flows", "neighbours"),
-        # # *** capacity_utilisation
-        # ("capacity_utilisation", "historical"),
-        # ("capacity_utilisation", "instrat_projection"),
-        # ("capacity_utilisation", "neighbours"),
-        # # *** capacity_addition_potentials
-        # ("capacity_addition_potentials", "instrat_projection"),
-        # ("capacity_addition_potentials", "instrat_res_potentials"),
-        # ("capacity_addition_potentials", "instrat_res_potentials_voivodeships"),
-        # ("capacity_addition_potentials", "instrat_other_potentials_voivodeships")
+def download_input_data(config: SimulationConfig):
+    config.inputs_static_dir.mkdir(exist_ok=True)
+    # Uncomment needed tables
+    for name, table in [
+        # # *** (1) technology_carrier_definitions ***
+        ("technology_carrier_definitions", "power grid"),
+        ("technology_carrier_definitions", "district heating"),
+        ("technology_carrier_definitions", "buildings"),
+        ("technology_carrier_definitions", "industry"),
+        # # *** (2) technology_data ***
+        ("technology_data", "instrat_2026"),
+        # # *** (3) fuel_data ***
+        ("fuel_data", "instrat_2026"),
+        # # *** (4) installed_capacity ***
+        ("installed_capacity", "main"),
+        ("installed_capacity", "WA"),
+        ("installed_capacity", "WD"),
+        ("installed_capacity", "coal_opt"),
+        ("installed_capacity", "PSE_econ"),
+        ("installed_capacity", "PSE_tech"),
+        # # *** (5) annual_energy_volumes ***
+        ("annual_energy_volumes", "historical"),
+        ("annual_energy_volumes", "PSE"),
+        # # *** (6) capacity_addition_potentials ***
+        ("capacity_addition_potentials", "instrat_projection"),
     ]:
-        df = gsheet_to_df(urls[name], sheet_name=variant)
+        df = gsheet_to_df(urls[name], sheet_name=table)
         df = ignore_commented_rows_columns(df)
-        df.to_csv(data_dir("input", f"{name};variant={variant}.csv"), index=False)
+        df.to_csv(config.inputs_static_dir / f"{name}={table}.csv", index=False)
 
 
 if __name__ == "__main__":
+    configure_logging()
+    config = SimulationConfig(scenario_name="instrat", year=2025)
 
-    download_input_data()
+    download_input_data(config)
