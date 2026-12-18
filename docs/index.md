@@ -1,0 +1,4 @@
+# Introduction
+PyPSA-PL is an optimization model of the Polish energy system built on the [PyPSA](https://docs.pypsa.org/latest/) framework. It optimizes hourly dispatch and capacity investment across the power grid, district heating, buildings, and industry (hydrogen) sectors. The model operates  on a single-node (copper plate) and accounts for transmission and distribution grid expansion costs. Historically, the model operated on 16 voivodeship-level spatial resolution. This provided spatial resolution but at increased optimization cost.
+
+The documentation is still in the process of refining. Don't hesitate to contact us about our mistakes.
