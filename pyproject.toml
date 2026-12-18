@@ -1,38 +1,54 @@
-[tool.poetry]
+[project]
 name = "pypsa-pl"
-version = "3.1.0"
-description = "PyPSA-PL: optimisation model of the Polish energy system"
+version = "2026.12.0"
+description = "Energy system optimization model for Poland built on PyPSA"
 authors = [
-    "Patryk Kubiczek <patryk.kubiczek@instrat.pl>",
-    "Kajetan Nowak <kajetan.nowak@instrat.pl>",   
+    {name = "Patryk Kubiczek", email = "patryk.kubiczek@gmail.com"},
+    {name = "Kajetan Nowak", email = "kajetan.nowak@instrat.pl"},
+    {name = "Marek Wieczorek", email = "marek.wieczorek@instrat.pl"}
 ]
 license = "MIT"
+license-files = ["LICENSE"]
 readme = "README.md"
-packages = [{include = "pypsa_pl", from = "src"}]
+requires-python = ">=3.12"
+keywords = ["energy", "modelling", "pypsa", "poland", "optimization"]
+dependencies = [
+    "notebook>=7.5.7",
+    "highspy>=1.14.0",
+    "pandas>=3.0.3",
+    "pydantic>=2.13.4",
+    "pypsa>=1.3.0",
+]
 
-[tool.poetry.dependencies]
-python = ">=3.10,<3.13"
-pypsa = "0.32.1"
-linopy = "0.5.0"
-highspy = "1.9.0"
-numpy = "^1.26.4"
-pandas = "^2.2.0"
-gspread = "5.12.4"
-pyarrow = "^15.0.0"
-python-dateutil = "2.9.0"
-xarray = "2024.2.0"
-matplotlib = "^3.8.3"
-notebook = "^7.1.2"
-ipywidgets = "^8.1.2"
-gurobipy = "12"
-cartopy = "^0.24.1"
-geopandas = "^1.0.1"
+[project.urls]
+Homepage = "https://instrat-pl.github.io/pypsa-pl/"
+Repository = "https://github.com/instrat-pl/pypsa-pl"
 
-[tool.poetry.group.dev.dependencies]
-icecream = "^2.1.3"
-requests = "^2.31.0"
+[dependency-groups]
+dev = [
+    "pre-commit>=4.6.0",
+    "python-dotenv>=1.2.4",
+    "ruff>=0.16.5",
+]
+docs = [
+    "zensical>=0.0.53",
+]
+solvers = [
+    "gurobipy>=13.0.2",
+    "mosek>=11.2.8",
+]
+data = [
+    "gspread>=6.2.1",
+]
 
 [build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires = ["uv_build>=0.11.18,<0.12"]
+build-backend = "uv_build"
 
+[tool.ruff.lint]
+# used to warn about docstring line-length
+extend-select = ["W505"]
+
+[tool.ruff.lint.pycodestyle]
+# equal to default line length used for code
+max-doc-length = 88

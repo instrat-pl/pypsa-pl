@@ -1,0 +1,28 @@
+sector,tech,carrier,parent_carrier,parent_type,input,output,output2,component,auto_generate,coupled_sector,color,order
+power grid,hard coal power SC,hard coal power,,,hard coal @ power grid,electricity EHV,,Link,FALSE,,#86858a,101
+power grid,hard coal power non-SC,hard coal power,,,hard coal @ power grid,electricity EHV,,Link,FALSE,,#86858a,102
+power grid,lignite power SC,lignite power,,,lignite @ power grid,electricity EHV,,Link,FALSE,,#56555a,111
+power grid,lignite power non-SC,lignite power,,,lignite @ power grid,electricity EHV,,Link,FALSE,,#56555a,112
+power grid,natural gas power CCGT,natural gas power CCGT,,,natural gas @ power grid,electricity EHV,,Link,FALSE,,#dcdce0,121
+power grid,natural gas power OCGT,natural gas power OCGT,,,natural gas @ power grid,electricity EHV,,Link,FALSE,,#c3c3c9,122
+power grid,nuclear power,nuclear power,,,,electricity EHV,,Generator,FALSE,,#942780,100
+power grid,other renewable power,other renewable power,,,,electricity HMV,,Generator,TRUE,,#dddcf8,212
+power grid,other power,other power,,,,electricity HMV,,Generator,TRUE,,#b1b0b5,211
+power grid,wind onshore,wind onshore,,,,electricity HMV,,Generator,FALSE,,#8FD9D5,301
+power grid,wind offshore,wind offshore,,,,electricity EHV,,Generator,FALSE,,#31A4A0,302
+power grid,solar PV utility,solar PV utility,,,,electricity HMV,,Generator,FALSE,,#B4B5F4,351
+power grid,hydro PSH dispatch,hydro PSH dispatch,,,hydro PSH storage,electricity HMV,,Link,FALSE,,#60BB78,401
+power grid,hydro PSH charge,hydro PSH charge,hydro PSH dispatch,group,electricity HMV,hydro PSH storage,,Link,TRUE,,#60BB78,402
+power grid,hydro PSH storage,hydro PSH storage,hydro PSH dispatch,group,,,,Store,TRUE,,#60BB78,403
+power grid,battery utility dispatch,battery utility dispatch,,,battery utility storage,electricity HMV,,Link,FALSE,,#CBE5CF,411
+power grid,battery utility charge,battery utility charge,battery utility dispatch,group,electricity HMV,battery utility storage,,Link,TRUE,,#CBE5CF,412
+power grid,battery utility storage,battery utility storage,,,,,,Store,TRUE,,#CBE5CF,413
+power grid,distribution HMV-LV,distribution HMV-LV,distribution HMV-LV,reverse,electricity HMV,electricity LV,,Link,TRUE,,#82745E,511
+power grid,distribution EHV-HMV,distribution EHV-HMV,distribution EHV-HMV,reverse,electricity EHV,electricity HMV,,Link,TRUE,,#635745,501
+power grid,transmission AC,transmission AC,,,electricity EHV,electricity EHV,,Line,FALSE,,#3E3528,521
+power grid,transmission DC,transmission DC,transmission DC,reverse,electricity EHV,electricity EHV,,Link,TRUE,,#3E3528,522
+power grid,electricity demand LV,electricity demand LV,,,electricity LV,,,Generator,TRUE,,#CAB89D,602
+power grid,electricity demand HMV,electricity demand HMV,,,electricity HMV,,,Generator,TRUE,,#F0DCBE,601
+power grid,hard coal @ power grid,hard coal,,,,hard coal @ power grid,,Generator,TRUE,,#86858a,2001
+power grid,lignite @ power grid,lignite,,,,lignite @ power grid,,Generator,TRUE,,#56555a,2002
+power grid,natural gas @ power grid,natural gas,,,,natural gas @ power grid,,Generator,TRUE,,#dcdce0,2003

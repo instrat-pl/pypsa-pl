@@ -1,0 +1,34 @@
+carrier,location,year,attribute,value
+electric boiler utility,PL,2030,max_growth,2000
+hard coal CHP,PL,2040,nom_max,0
+hard coal CHP,PL,2045,nom_max,0
+hard coal CHP,PL,2050,nom_max,0
+hard coal power,PL,2045,nom_max,0
+hard coal power,PL,2050,nom_max,0
+lignite power,PL,2045,nom_max,0
+lignite power,PL,2050,nom_max,0
+natural gas CHP,PL,2030,max_growth,1380
+natural gas CHP,PL,2035,max_growth,3000
+natural gas power,PL,2030,max_growth,2810
+natural gas power peaker,PL,2030,max_growth,2000
+nuclear power,PL,2030,nom_max,0
+nuclear power,PL,2035,nom_max,0
+nuclear power,PL,2040,nom_max,3120
+nuclear power,PL,2045,nom_max,8460
+nuclear power,PL,2050,nom_max,13590
+solar PV utility,PL,2030,max_growth,7500
+solar PV utility,PL,2035,max_growth,7500
+solar PV utility,PL,2040,max_growth,7500
+solar PV utility,PL,2045,max_growth,7500
+solar PV utility,PL,2050,max_growth,7500
+wind offshore,PL,2030,max_growth,6030
+wind offshore,PL,2035,max_growth,5160
+wind offshore,PL,2040,max_growth,6750
+wind offshore,PL,2045,max_growth,6750
+wind offshore,PL,2050,max_growth,6750
+wind onshore,PL,2030,max_growth,7500
+wind onshore,PL,2035,max_growth,10000
+wind onshore,PL,2040,max_growth,10000
+wind onshore,PL,2045,max_growth,10000
+wind onshore,PL,2050,max_growth,10000
+wind onshore,PL,2025,nom_max,15000
