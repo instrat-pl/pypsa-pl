@@ -1,0 +1,22 @@
+carrier,location,parameter,type,year,value
+electricity demand HMV,PL,profile_volume,inflow,2025,93.1
+electricity demand LV,PL,profile_volume,inflow,2025,67.4
+heat demand DH,PL,profile_volume,inflow,2025,61.2
+hydrogen demand,PL,volume,inflow,2025,0.02
+other power,PL,profile_volume,outflow,2025,8.17
+other renewable power,PL,profile_volume,outflow,2025,4.85
+other heat utility,PL,profile_volume,outflow,2025,13.2
+electricity demand HMV,PL,profile_volume,inflow,2030,104.5
+electricity demand LV,PL,profile_volume,inflow,2030,75.7
+heat demand DH,PL,profile_volume,inflow,2030,61.2
+hydrogen demand,PL,volume,inflow,2030,0.02
+other power,PL,profile_volume,outflow,2030,8.17
+other renewable power,PL,profile_volume,outflow,2030,4.85
+other heat,PL,profile_volume,outflow,2030,13.2
+electricity demand HMV,PL,profile_volume,inflow,2035,113.2
+electricity demand LV,PL,profile_volume,inflow,2035,82.0
+heat demand DH,PL,profile_volume,inflow,2035,61.2
+hydrogen demand,PL,volume,inflow,2035,0.02
+other power,PL,profile_volume,outflow,2035,8.17
+other renewable power,PL,profile_volume,outflow,2035,4.85
+other heat,PL,profile_volume,outflow,2035,13.2

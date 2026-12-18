@@ -1,0 +1,12 @@
+sector,tech,location,location2,tag,tech_year,capacity_type,from_year,to_year,input_bus_tag,output_bus_tag,output2_bus_tag,nom,nom_min,nom_max,length
+district heating,heat pump utility AW,PL,,,2020,addition,2025,,,,,0,,,
+district heating,electric boiler utility,PL,,,2020,addition,2025,,,,,0,,,
+district heating,heat storage utility dispatch,PL,,,2020,addition,2025,,,,,0,,,
+power grid,battery utility dispatch,PL,,,2020,addition,2025,,,,,0,,,
+power grid,battery utility storage,PL,,,2020,addition,2025,,,,,0,,,
+power grid,wind onshore,PL,,,2020,addition,2025,,,,,0,,,
+power grid,solar PV utility,PL,,,2020,addition,2025,,,,,0,,,
+power grid,natural gas power CCGT,PL,,,2020,addition,2025,,,,,0,,,
+power grid,natural gas power OCGT,PL,,,2020,addition,2025,,,,,0,,,
+power grid,distribution HMV-LV,PL,,,2020,addition,2025,,,,,0,,,
+power grid,distribution EHV-HMV,PL,,,2020,addition,2025,,,,,0,,,

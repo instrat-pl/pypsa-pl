@@ -1,0 +1,7 @@
+sector,tech,carrier,parent_carrier,parent_type,input,output,output2,component,auto_generate,coupled_sector,color,order
+industry,electrolyser,electrolyser,,,electricity HMV,hydrogen,,Link,FALSE,,#BBE7E4,681
+industry,hydrogen storage dispatch,hydrogen storage dispatch,,,hydrogen storage,hydrogen,,Link,FALSE,,#3456C0,781
+industry,hydrogen storage charge,hydrogen storage charge,hydrogen storage dispatch,group,hydrogen,hydrogen storage,,Link,TRUE,,#3456C0,782
+industry,hydrogen storage,hydrogen storage,hydrogen storage dispatch,group,,,,Store,TRUE,,#3456C0,783
+industry,hydrogen demand,hydrogen demand,,,hydrogen,,,Generator,TRUE,,#F0DCBE,1081
+industry,electricity HMV purchase,electricity HMV purchase,,,,electricity HMV,,Generator,TRUE,power grid,#CAB89D,2011

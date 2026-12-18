@@ -1,0 +1,21 @@
+sector,tech,carrier,parent_carrier,parent_type,input,output,output2,component,auto_generate,coupled_sector,color,order
+buildings,solar PV small,solar PV small,,,,electricity LV,,Generator,FALSE,,#868FEE,361
+buildings,battery small dispatch,battery small dispatch,,,battery small storage,electricity LV,,Link,FALSE,,#8CC898,421
+buildings,battery small charge,battery small charge,battery small dispatch,group,electricity LV,battery small storage,,Link,TRUE,,#8CC898,422
+buildings,battery small storage,battery small storage,battery small dispatch,group,,,,Store,TRUE,,#8CC898,423
+buildings,electricity demand buildings,electricity demand buildings,,,electricity LV,,,Generator,TRUE,power grid,#CAB89D,611
+buildings,BEV inflexible count,BEV count,,,,BEV count,,Generator,FALSE,,#F3D6EB,651
+buildings,BEV flexible count,BEV count,,,,BEV count,,Generator,FALSE,,#F3D6EB,652
+buildings,BEV charger,BEV charger,BEV count,group,electricity LV,BEV battery,,Link,TRUE,,#F3D6EB,652
+buildings,BEV battery,BEV battery,BEV count,group,,,,Store,TRUE,,#F3D6EB,653
+buildings,BEV electricity demand,BEV electricity demand,BEV count,group,BEV battery,,,Generator,TRUE,,#CAB89D,661
+buildings,heat pump small AW,heat pump small,,,electricity LV,heat decentralised,,Link,FALSE,,#6734C3,751
+buildings,heat pump small GW,heat pump small,,,electricity LV,heat decentralised,,Link,FALSE,,#6734C3,752
+buildings,electric boiler small backup,electric boiler small backup,heat pump small,group,electricity LV,heat decentralised,,Link,TRUE,,#AD83E7,761
+buildings,heat storage small dispatch,heat storage small dispatch,,,heat storage small,heat decentralised,,Link,FALSE,,#8C59DE,771
+buildings,heat storage small charge,heat storage small charge,heat storage small dispatch,group,heat decentralised,heat storage small,,Link,TRUE,,#8C59DE,772
+buildings,heat storage small,heat storage small,heat storage small dispatch,group,,,,Store,TRUE,,#8C59DE,773
+buildings,space heating demand,space heating demand,heat pump small,group,heat decentralised,,,Generator,TRUE,,#CAB89D,1011
+buildings,water heating demand,water heating demand,heat pump small,group,heat decentralised,,,Generator,TRUE,,#CAB89D,1012
+buildings,electricity LV purchase,electricity LV purchase,,,,electricity LV,,Generator,TRUE,power grid,#F0DCBE,2021
+buildings,electricity LV sales,electricity LV sales,,,electricity LV,,,Generator,TRUE,power grid,#F0DCBE,2022

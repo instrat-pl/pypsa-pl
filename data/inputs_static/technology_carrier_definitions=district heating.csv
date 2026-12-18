@@ -1,0 +1,19 @@
+sector,tech,carrier,parent_carrier,parent_type,input,output,output2,component,auto_generate,coupled_sector,color,order
+district heating,hard coal CHP,hard coal CHP,,,hard coal @ district heating,electricity HMV,heat produced,Link,FALSE,,#86858a,105
+district heating,hard coal boiler utility,hard coal boiler utility,,,hard coal @ district heating,heat produced,,Link,FALSE,,#86858a,106
+district heating,natural gas CHP CCGT,natural gas CHP,,,natural gas @ district heating,electricity HMV,heat produced,Link,FALSE,,#dcdce0,125
+district heating,natural gas CHP engine,natural gas CHP,,,natural gas @ district heating,electricity HMV,heat produced,Link,FALSE,,#dcdce0,126
+district heating,natural gas boiler utility,natural gas boiler utility,,,natural gas @ district heating,heat produced,,Link,FALSE,,#dcdce0,128
+district heating,other heat utility,other heat utility,,,,heat produced,,Generator,TRUE,,#b1b0b5,216
+district heating,heat pump utility AW,heat pump utility,,,electricity HMV,heat produced,,Link,FALSE,,#CAAFEB,705
+district heating,heat pump utility WW,heat pump utility,,,electricity HMV,heat produced,,Link,FALSE,,#CAAFEB,706
+district heating,electric boiler utility,electric boiler utility,,,electricity HMV,heat produced,,Link,FALSE,,#AD83E7,707
+district heating,heat storage utility dispatch,heat storage utility dispatch,,,heat storage utility,heat produced,,Link,FALSE,,#8C59DE,805
+district heating,heat storage utility charge,heat storage utility charge,heat storage utility dispatch,group,heat produced,heat storage utility,,Link,TRUE,,#8C59DE,806
+district heating,heat storage utility,heat storage utility,heat storage utility dispatch,group,,,,Store,TRUE,,#8C59DE,807
+district heating,heat distribution,heat distribution,,,heat produced,heat consumed,,Link,FALSE,,#82745E,905
+district heating,heat demand DH,heat demand DH,,,heat consumed,,,Generator,TRUE,,#CAB89D,1005
+district heating,hard coal @ district heating,hard coal,,,,hard coal @ district heating,,Generator,TRUE,,#86858a,2001
+district heating,natural gas @ district heating,natural gas,,,,natural gas @ district heating,,Generator,TRUE,,#dcdce0,2003
+district heating,electricity HMV purchase,electricity HMV purchase,,,,electricity HMV,,Generator,TRUE,power grid,#F0DCBE,2011
+district heating,electricity HMV sales,electricity HMV sales,,,electricity HMV,,,Generator,TRUE,power grid,#F0DCBE,2012

@@ -1,0 +1,342 @@
+sector,tech,parameter,tech_year,value,value_low,value_high
+buildings,battery small charge,efficiency,,0.9,0.9,0.9
+buildings,battery small charge,lifetime,,20,20,20
+buildings,battery small charge,parent_ratio,,0.9,0.9,0.9
+buildings,battery small dispatch,efficiency,,1,1,1
+buildings,battery small dispatch,fom_cost,2015,52000,52000,52000
+buildings,battery small dispatch,fom_cost,2020,52000,52000,52000
+buildings,battery small dispatch,fom_cost,2025,52000,52000,52000
+buildings,battery small dispatch,fom_cost,2030,41000,41000,41000
+buildings,battery small dispatch,fom_cost,2035,36000,36000,36000
+buildings,battery small dispatch,fom_cost,2040,36000,36000,36000
+buildings,battery small dispatch,fom_cost,2045,36000,36000,36000
+buildings,battery small dispatch,fom_cost,2050,36000,36000,36000
+buildings,battery small dispatch,lifetime,,20,20,20
+buildings,battery small dispatch,overnight_cost,2015,5200000,5200000,5200000
+buildings,battery small dispatch,overnight_cost,2020,5200000,5200000,5200000
+buildings,battery small dispatch,overnight_cost,2025,5200000,5200000,5200000
+buildings,battery small dispatch,overnight_cost,2030,4100000,4100000,4100000
+buildings,battery small dispatch,overnight_cost,2035,3600000,3600000,3600000
+buildings,battery small dispatch,overnight_cost,2040,3600000,3600000,3600000
+buildings,battery small dispatch,overnight_cost,2045,3600000,3600000,3600000
+buildings,battery small dispatch,overnight_cost,2050,3600000,3600000,3600000
+buildings,battery small dispatch,vom_cost,,10,10,10
+buildings,battery small storage,lifetime,,20,20,20
+buildings,battery small storage,parent_ratio,,2,2,2
+buildings,BEV battery,lifetime,,20,20,20
+buildings,BEV battery,parent_ratio,,50,50,50
+buildings,BEV charger,efficiency,,0.9,0.9,0.9
+buildings,BEV charger,lifetime,,20,20,20
+buildings,BEV charger,parent_ratio,,5,5,5
+buildings,BEV electricity demand,parent_ratio_volume,,1800,1800,1800
+buildings,BEV flexible count,flex_potential_per_vehicle,,6,6,6
+buildings,electric boiler small backup,parent_ratio,,1,1,1
+buildings,heat pump small AW,efficiency,,5,5,5
+buildings,heat pump small AW,fom_cost,2020,170000,170000,170000
+buildings,heat pump small AW,fom_cost,2025,120000,120000,120000
+buildings,heat pump small AW,fom_cost,2030,120000,120000,120000
+buildings,heat pump small AW,fom_cost,2035,110000,110000,110000
+buildings,heat pump small AW,fom_cost,2040,110000,110000,110000
+buildings,heat pump small AW,fom_cost,2045,110000,110000,110000
+buildings,heat pump small AW,lifetime,,20,20,20
+buildings,heat pump small AW,overnight_cost,2020,3700000,3700000,3700000
+buildings,heat pump small AW,overnight_cost,2025,3500000,3500000,3500000
+buildings,heat pump small AW,overnight_cost,2030,3300000,3300000,3300000
+buildings,heat pump small AW,overnight_cost,2035,3200000,3200000,3200000
+buildings,heat pump small AW,overnight_cost,2040,3100000,3100000,3100000
+buildings,heat pump small AW,overnight_cost,2045,3000000,3000000,3000000
+buildings,heat pump small GW,efficiency,,5,5,5
+buildings,heat pump small GW,fom_cost,2020,220000,220000,220000
+buildings,heat pump small GW,fom_cost,2025,150000,150000,150000
+buildings,heat pump small GW,fom_cost,2030,150000,150000,150000
+buildings,heat pump small GW,fom_cost,2035,150000,150000,150000
+buildings,heat pump small GW,fom_cost,2040,140000,140000,140000
+buildings,heat pump small GW,fom_cost,2045,140000,140000,140000
+buildings,heat pump small GW,lifetime,,20,20,20
+buildings,heat pump small GW,overnight_cost,2020,7600000,7600000,7600000
+buildings,heat pump small GW,overnight_cost,2025,7300000,7300000,7300000
+buildings,heat pump small GW,overnight_cost,2030,6900000,6900000,6900000
+buildings,heat pump small GW,overnight_cost,2035,6700000,6700000,6700000
+buildings,heat pump small GW,overnight_cost,2040,6500000,6500000,6500000
+buildings,heat pump small GW,overnight_cost,2045,6400000,6400000,6400000
+buildings,heat storage small,lifetime,,20,20,20
+buildings,heat storage small,parent_ratio,,2,2,2
+buildings,heat storage small charge,efficiency,,0.99,0.99,0.99
+buildings,heat storage small charge,lifetime,,20,20,20
+buildings,heat storage small charge,parent_ratio,,1,1,1
+buildings,heat storage small dispatch,efficiency,,1,1,1
+buildings,heat storage small dispatch,fom_cost,,1,1,1
+buildings,heat storage small dispatch,lifetime,,20,20,20
+buildings,heat storage small dispatch,overnight_cost,,310000,310000,310000
+buildings,heat storage small dispatch,standing_loss,,0.02,0.02,0.02
+buildings,heat storage small dispatch,vom_cost,,10,10,10
+buildings,solar PV small,fom_cost,2020,71000,71000,71000
+buildings,solar PV small,fom_cost,2025,65000,65000,65000
+buildings,solar PV small,fom_cost,2030,58000,58000,58000
+buildings,solar PV small,fom_cost,2035,55000,55000,55000
+buildings,solar PV small,fom_cost,2040,52000,52000,52000
+buildings,solar PV small,fom_cost,2045,51000,51000,51000
+buildings,solar PV small,lifetime,,25,25,25
+buildings,solar PV small,overnight_cost,2020,4900000,4900000,4900000
+buildings,solar PV small,overnight_cost,2025,4100000,4100000,4100000
+buildings,solar PV small,overnight_cost,2030,3300000,3300000,3300000
+buildings,solar PV small,overnight_cost,2035,3000000,3000000,3000000
+buildings,solar PV small,overnight_cost,2040,2700000,2700000,2700000
+buildings,solar PV small,overnight_cost,2045,2600000,2600000,2600000
+buildings,solar PV small,vom_cost,,0,0,0
+buildings,space heating demand,parent_ratio_volume,,920,920,920
+buildings,water heating demand,parent_ratio_volume,,390,390,390
+district heating,electric boiler utility,efficiency,,1,1,1
+district heating,electric boiler utility,fom_cost,,7300,7300,7300
+district heating,electric boiler utility,lifetime,,25,25,25
+district heating,electric boiler utility,overnight_cost,,480000,480000,480000
+district heating,electric boiler utility,p_max_pu,,0.99,0.99,0.99
+district heating,electric boiler utility,vom_cost,,6.1,6.1,6.1
+district heating,hard coal boiler utility,efficiency,,0.75,0.75,0.75
+district heating,hard coal boiler utility,fom_cost,,240000,240000,240000
+district heating,hard coal boiler utility,lifetime,,20,20,20
+district heating,hard coal boiler utility,overnight_cost,,3100000,3100000,3100000
+district heating,hard coal boiler utility,p_max_pu,,0.9,0.9,0.9
+district heating,hard coal boiler utility,vom_cost,,0,0,0
+district heating,hard coal CHP,efficiency,,0.27,0.27,0.27
+district heating,hard coal CHP,efficiency2,,0.45,0.45,0.45
+district heating,hard coal CHP,fom_cost,,220000,220000,220000
+district heating,hard coal CHP,lifetime,,25,25,25
+district heating,hard coal CHP,overnight_cost,,14000000,14000000,14000000
+district heating,hard coal CHP,p_max_pu,,0.85,0.85,0.85
+district heating,hard coal CHP,vom_cost,,21,21,21
+district heating,heat distribution,efficiency,,0.9,0.9,0.9
+district heating,heat pump utility AW,efficiency,,3.2,3.2,3.2
+district heating,heat pump utility AW,fom_cost,,14000,14000,14000
+district heating,heat pump utility AW,lifetime,,25,25,25
+district heating,heat pump utility AW,overnight_cost,2020,5800000,5800000,5800000
+district heating,heat pump utility AW,overnight_cost,2025,5800000,5800000,5800000
+district heating,heat pump utility AW,overnight_cost,2030,5200000,5200000,5200000
+district heating,heat pump utility AW,overnight_cost,2035,5200000,5200000,5200000
+district heating,heat pump utility AW,overnight_cost,2040,5200000,5200000,5200000
+district heating,heat pump utility AW,overnight_cost,2045,5200000,5200000,5200000
+district heating,heat pump utility AW,p_max_pu,,0.98,0.98,0.98
+district heating,heat pump utility AW,vom_cost,,11,11,11
+district heating,heat pump utility WW,efficiency,,4.5,4.5,4.5
+district heating,heat pump utility WW,fom_cost,,14000,14000,14000
+district heating,heat pump utility WW,lifetime,,25,25,25
+district heating,heat pump utility WW,overnight_cost,2020,4500000,4500000,4500000
+district heating,heat pump utility WW,overnight_cost,2025,4500000,4500000,4500000
+district heating,heat pump utility WW,overnight_cost,2030,3900000,3900000,3900000
+district heating,heat pump utility WW,overnight_cost,2035,3900000,3900000,3900000
+district heating,heat pump utility WW,overnight_cost,2040,3900000,3900000,3900000
+district heating,heat pump utility WW,overnight_cost,2045,3900000,3900000,3900000
+district heating,heat pump utility WW,p_max_pu,,0.98,0.98,0.98
+district heating,heat pump utility WW,vom_cost,,11,11,11
+district heating,heat storage utility,fom_cost,,810,810,810
+district heating,heat storage utility,lifetime,,25,25,25
+district heating,heat storage utility,overnight_cost,,40000,40000,40000
+district heating,heat storage utility,parent_ratio,,6,6,6
+district heating,heat storage utility,standing_loss,,0.002,0.002,0.002
+district heating,heat storage utility charge,efficiency,,0.99,0.99,0.99
+district heating,heat storage utility charge,lifetime,,25,25,25
+district heating,heat storage utility charge,parent_ratio,,0.99,0.99,0.99
+district heating,heat storage utility dispatch,efficiency,,1,1,1
+district heating,heat storage utility dispatch,lifetime,,25,25,25
+district heating,natural gas boiler utility,efficiency,,0.85,0.85,0.85
+district heating,natural gas boiler utility,fom_cost,,87000,87000,87000
+district heating,natural gas boiler utility,lifetime,,20,20,20
+district heating,natural gas boiler utility,overnight_cost,,1800000,1800000,1800000
+district heating,natural gas boiler utility,p_max_pu,,0.9,0.9,0.9
+district heating,natural gas boiler utility,vom_cost,,0,0,0
+district heating,natural gas CHP CCGT,efficiency,,0.52,0.52,0.52
+district heating,natural gas CHP CCGT,efficiency2,,0.31,0.31,0.31
+district heating,natural gas CHP CCGT,fom_cost,,200000,200000,200000
+district heating,natural gas CHP CCGT,lifetime,,25,25,25
+district heating,natural gas CHP CCGT,overnight_cost,,6000000,6000000,6000000
+district heating,natural gas CHP CCGT,p_max_pu,,0.95,0.95,0.95
+district heating,natural gas CHP CCGT,vom_cost,,30,30,30
+district heating,natural gas CHP engine,efficiency,,0.45,0.45,0.45
+district heating,natural gas CHP engine,efficiency2,,0.47,0.47,0.47
+district heating,natural gas CHP engine,fom_cost,,66000,66000,66000
+district heating,natural gas CHP engine,lifetime,,25,25,25
+district heating,natural gas CHP engine,overnight_cost,,6400000,6400000,6400000
+district heating,natural gas CHP engine,p_max_pu,,0.95,0.95,0.95
+district heating,natural gas CHP engine,vom_cost,,36,36,36
+district heating,other heat utility,vom_cost,,210,210,210
+industry,electrolyser,efficiency,2020,0.6,0.6,0.6
+industry,electrolyser,efficiency,2025,0.6,0.6,0.6
+industry,electrolyser,efficiency,2030,0.63,0.63,0.63
+industry,electrolyser,efficiency,2035,0.66,0.66,0.66
+industry,electrolyser,efficiency,2040,0.7,0.7,0.7
+industry,electrolyser,efficiency,2045,0.7,0.7,0.7
+industry,electrolyser,fom_cost,2020,560000,560000,560000
+industry,electrolyser,fom_cost,2025,560000,560000,560000
+industry,electrolyser,fom_cost,2030,540000,540000,540000
+industry,electrolyser,fom_cost,2035,430000,430000,430000
+industry,electrolyser,fom_cost,2040,350000,350000,350000
+industry,electrolyser,fom_cost,2045,0,0,0
+industry,electrolyser,lifetime,,25,25,25
+industry,electrolyser,overnight_cost,2020,16000000,16000000,16000000
+industry,electrolyser,overnight_cost,2025,16000000,16000000,16000000
+industry,electrolyser,overnight_cost,2030,15000000,15000000,15000000
+industry,electrolyser,overnight_cost,2035,12000000,12000000,12000000
+industry,electrolyser,overnight_cost,2040,10000000,10000000,10000000
+industry,electrolyser,overnight_cost,2045,10000000,10000000,10000000
+industry,electrolyser,vom_cost,2020,43,43,43
+industry,electrolyser,vom_cost,2025,43,43,43
+industry,electrolyser,vom_cost,2030,41,41,41
+industry,electrolyser,vom_cost,2035,34,34,34
+industry,electrolyser,vom_cost,2040,28,28,28
+industry,electrolyser,vom_cost,2045,0,0,0
+industry,hydrogen storage,fom_cost,2020,0,0,0
+industry,hydrogen storage,lifetime,,25,25,25
+industry,hydrogen storage,overnight_cost,2020,390000,390000,390000
+industry,hydrogen storage,overnight_cost,2025,390000,390000,390000
+industry,hydrogen storage,overnight_cost,2030,390000,390000,390000
+industry,hydrogen storage,overnight_cost,2035,390000,390000,390000
+industry,hydrogen storage,overnight_cost,2040,0,0,0
+industry,hydrogen storage,overnight_cost,2045,0,0,0
+industry,hydrogen storage charge,efficiency,,0.99,0.99,0.99
+industry,hydrogen storage charge,parent_ratio,,0.1,0.1,0.1
+industry,hydrogen storage charge,vom_cost,,30,30,30
+industry,hydrogen storage discharge,efficiency,,1,1,1
+industry,hydrogen storage discharge,parent_ratio,,1,1,1
+power grid,battery utility charge,efficiency,,0.9,0.9,0.9
+power grid,battery utility charge,lifetime,,20,20,20
+power grid,battery utility charge,parent_ratio,,0.9,0.9,0.9
+power grid,battery utility dispatch,efficiency,,1,1,1
+power grid,battery utility dispatch,fom_cost,,3700,3700,3700
+power grid,battery utility dispatch,lifetime,,20,20,20
+power grid,battery utility dispatch,overnight_cost,2020,1800000,1800000,1800000
+power grid,battery utility dispatch,overnight_cost,2025,1500000,1500000,1500000
+power grid,battery utility dispatch,overnight_cost,2030,1100000,1100000,1100000
+power grid,battery utility dispatch,overnight_cost,2035,880000,880000,880000
+power grid,battery utility dispatch,overnight_cost,2040,680000,680000,680000
+power grid,battery utility dispatch,overnight_cost,2045,540000,540000,540000
+power grid,battery utility dispatch,vom_cost,,14,14,14
+power grid,battery utility storage,fom_cost,,0,0,0
+power grid,battery utility storage,lifetime,,20,20,20
+power grid,battery utility storage,overnight_cost,2020,1600000,1600000,1600000
+power grid,battery utility storage,overnight_cost,2025,1300000,1300000,1300000
+power grid,battery utility storage,overnight_cost,2030,960000,960000,960000
+power grid,battery utility storage,overnight_cost,2035,800000,800000,800000
+power grid,battery utility storage,overnight_cost,2040,640000,640000,640000
+power grid,battery utility storage,overnight_cost,2045,570000,570000,570000
+power grid,distribution EHV-HMV,efficiency,,0.97,0.97,0.97
+power grid,distribution EHV-HMV,fom_cost,,330000,330000,330000
+power grid,distribution EHV-HMV,lifetime,,40,40,40
+power grid,distribution EHV-HMV,overnight_cost,,11000000,11000000,11000000
+power grid,distribution HMV-LV,efficiency,,0.96,0.96,0.96
+power grid,distribution HMV-LV,fom_cost,,330000,330000,330000
+power grid,distribution HMV-LV,lifetime,,40,40,40
+power grid,distribution HMV-LV,overnight_cost,,11000000,11000000,11000000
+power grid,hard coal power non-SC,efficiency,,0.33,0.33,0.33
+power grid,hard coal power non-SC,fom_cost,,220000,220000,220000
+power grid,hard coal power non-SC,is_synchronous,,1,1,1
+power grid,hard coal power non-SC,lifetime,,25,25,25
+power grid,hard coal power non-SC,p_max_pu,,0.85,0.85,0.85
+power grid,hard coal power non-SC,vom_cost,,21,21,21
+power grid,hard coal power SC,efficiency,,0.43,0.43,0.43
+power grid,hard coal power SC,fom_cost,,220000,220000,220000
+power grid,hard coal power SC,is_synchronous,,1,1,1
+power grid,hard coal power SC,lifetime,,25,25,25
+power grid,hard coal power SC,overnight_cost,,14000000,14000000,14000000
+power grid,hard coal power SC,p_max_pu,,0.9,0.9,0.9
+power grid,hard coal power SC,vom_cost,,21,21,21
+power grid,hydro PSH charge,efficiency,,0.7,0.7,0.7
+power grid,hydro PSH charge,lifetime,,50,50,50
+power grid,hydro PSH charge,parent_ratio,2020,0.63,0.63,0.63
+power grid,hydro PSH charge,parent_ratio,2025,0.68,0.68,0.68
+power grid,hydro PSH charge,parent_ratio,2030,0.68,0.68,0.68
+power grid,hydro PSH charge,parent_ratio,2035,0.68,0.68,0.68
+power grid,hydro PSH charge,parent_ratio,2040,0.68,0.68,0.68
+power grid,hydro PSH charge,parent_ratio,2045,0.68,0.68,0.68
+power grid,hydro PSH dispatch,efficiency,,1,1,1
+power grid,hydro PSH dispatch,fom_cost,,54000,54000,54000
+power grid,hydro PSH dispatch,lifetime,,50,50,50
+power grid,hydro PSH dispatch,overnight_cost,,7200000,7200000,7200000
+power grid,hydro PSH dispatch,vom_cost,,10,10,10
+power grid,hydro PSH storage,lifetime,,50,50,50
+power grid,hydro PSH storage,parent_ratio,,5,5,5
+power grid,lignite power non-SC,efficiency,,0.33,0.33,0.33
+power grid,lignite power non-SC,fom_cost,,680000,680000,680000
+power grid,lignite power non-SC,is_synchronous,,1,1,1
+power grid,lignite power non-SC,lifetime,,25,25,25
+power grid,lignite power non-SC,p_max_pu,,0.85,0.85,0.85
+power grid,lignite power non-SC,vom_cost,,21,21,21
+power grid,lignite power SC,efficiency,,0.4,0.4,0.4
+power grid,lignite power SC,fom_cost,,600000,600000,600000
+power grid,lignite power SC,is_synchronous,,1,1,1
+power grid,lignite power SC,lifetime,,25,25,25
+power grid,lignite power SC,overnight_cost,,14000000,14000000,14000000
+power grid,lignite power SC,p_max_pu,,0.9,0.9,0.9
+power grid,lignite power SC,vom_cost,,21,21,21
+power grid,natural gas power CCGT,efficiency,,0.56,0.56,0.56
+power grid,natural gas power CCGT,fom_cost,,160000,160000,160000
+power grid,natural gas power CCGT,is_synchronous,,1,1,1
+power grid,natural gas power CCGT,lifetime,,25,25,25
+power grid,natural gas power CCGT,overnight_cost,,4800000,4800000,4800000
+power grid,natural gas power CCGT,p_max_pu,,0.95,0.95,0.95
+power grid,natural gas power CCGT,vom_cost,,30,30,30
+power grid,natural gas power OCGT,efficiency,,0.43,0.43,0.43
+power grid,natural gas power OCGT,fom_cost,,49000,49000,49000
+power grid,natural gas power OCGT,is_synchronous,,1,1,1
+power grid,natural gas power OCGT,lifetime,,25,25,25
+power grid,natural gas power OCGT,overnight_cost,,3200000,3200000,3200000
+power grid,natural gas power OCGT,p_max_pu,,0.95,0.95,0.95
+power grid,natural gas power OCGT,vom_cost,,36,36,36
+power grid,nuclear power,efficiency,,0.32,0.32,0.32
+power grid,nuclear power,fom_cost,,1200000,1200000,1200000
+power grid,nuclear power,is_synchronous,,1,1,1
+power grid,nuclear power,lifetime,,60,60,60
+power grid,nuclear power,overnight_cost,,48000000,48000000,48000000
+power grid,nuclear power,p_max_pu,,0.95,0.95,0.95
+power grid,nuclear power,vom_cost,,37,37,37
+power grid,other power,vom_cost,,460,460,460
+power grid,other renewable power,vom_cost,,450,450,450
+power grid,solar PV utility,fom_cost,2020,57000,57000,57000
+power grid,solar PV utility,fom_cost,2025,53000,53000,53000
+power grid,solar PV utility,fom_cost,2030,49000,49000,49000
+power grid,solar PV utility,fom_cost,2035,45000,45000,45000
+power grid,solar PV utility,fom_cost,2040,41000,41000,41000
+power grid,solar PV utility,fom_cost,2045,40000,40000,40000
+power grid,solar PV utility,lifetime,,25,25,25
+power grid,solar PV utility,overnight_cost,2020,3600000,3600000,3600000
+power grid,solar PV utility,overnight_cost,2025,3000000,3000000,3000000
+power grid,solar PV utility,overnight_cost,2030,2500000,2500000,2500000
+power grid,solar PV utility,overnight_cost,2035,2300000,2300000,2300000
+power grid,solar PV utility,overnight_cost,2040,2100000,2100000,2100000
+power grid,solar PV utility,overnight_cost,2045,2000000,2000000,2000000
+power grid,solar PV utility,vom_cost,,0,0,0
+power grid,transmission AC,efficiency,,1,1,1
+power grid,transmission AC,fom_cost_per_km,,0.032,0.032,0.032
+power grid,transmission AC,lifetime,,40,40,40
+power grid,transmission AC,overnight_cost_per_km,,3000,3000,3000
+power grid,transmission DC,efficiency,,1,1,1
+power grid,transmission DC,fom_cost_per_km,,1.1,1.1,1.1
+power grid,transmission DC,lifetime,,40,40,40
+power grid,transmission DC,overnight_cost_per_km,,1.1,1.1,1.1
+power grid,wind offshore,fom_cost,2020,320000,320000,320000
+power grid,wind offshore,fom_cost,2025,270000,270000,270000
+power grid,wind offshore,fom_cost,2030,250000,250000,250000
+power grid,wind offshore,fom_cost,2035,230000,230000,230000
+power grid,wind offshore,fom_cost,2040,220000,220000,220000
+power grid,wind offshore,fom_cost,2045,210000,210000,210000
+power grid,wind offshore,lifetime,,30,30,30
+power grid,wind offshore,overnight_cost,2020,22000000,22000000,22000000
+power grid,wind offshore,overnight_cost,2025,19000000,19000000,19000000
+power grid,wind offshore,overnight_cost,2030,18000000,18000000,18000000
+power grid,wind offshore,overnight_cost,2035,18000000,18000000,18000000
+power grid,wind offshore,overnight_cost,2040,17000000,17000000,17000000
+power grid,wind offshore,overnight_cost,2045,17000000,17000000,17000000
+power grid,wind offshore,vom_cost,,32,32,32
+power grid,wind onshore,fom_cost,2020,100000,80000,113000
+power grid,wind onshore,fom_cost,2025,110000,88000,124300
+power grid,wind onshore,fom_cost,2030,110000,88000,124300
+power grid,wind onshore,fom_cost,2035,100000,80000,113000
+power grid,wind onshore,fom_cost,2040,100000,80000,113000
+power grid,wind onshore,fom_cost,2045,100000,80000,113000
+power grid,wind onshore,lifetime,,25,25,25
+power grid,wind onshore,overnight_cost,2020,7500000,6000000,8475000
+power grid,wind onshore,overnight_cost,2025,7400000,5920000,8362000
+power grid,wind onshore,overnight_cost,2030,7200000,5760000,8136000
+power grid,wind onshore,overnight_cost,2035,7100000,5680000,8023000
+power grid,wind onshore,overnight_cost,2040,6900000,5520000,7797000
+power grid,wind onshore,overnight_cost,2045,6800000,5440000,7684000
+power grid,wind onshore,vom_cost,,5,5,5

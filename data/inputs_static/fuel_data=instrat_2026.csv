@@ -1,0 +1,48 @@
+carrier,parameter,year,value,value_low,value_high
+co2_emissions,co2_cost,2020,170.0,170.0,170.0
+co2_emissions,co2_cost,2021,360.0,360.0,360.0
+co2_emissions,co2_cost,2022,450.0,450.0,450.0
+co2_emissions,co2_cost,2023,410.0,410.0,410.0
+co2_emissions,co2_cost,2024,290.0,290.0,290.0
+co2_emissions,co2_cost,2025,310.0,310.0,310.0
+co2_emissions,co2_cost,2030,540.0,378.0,594.0
+co2_emissions,co2_cost,2035,640.0,640.0,640.0
+co2_emissions,co2_cost,2040,1300.0,1300.0,1300.0
+co2_emissions,co2_cost,2045,1300.0,1300.0,1300.0
+co2_emissions,co2_cost,2050,1300.0,1300.0,1300.0
+hard coal,co2_emissions,,0.34,0.34,0.34
+hard coal,fuel_cost,2020,64.0,64.0,64.0
+hard coal,fuel_cost,2021,61.0,61.0,61.0
+hard coal,fuel_cost,2022,120.0,120.0,120.0
+hard coal,fuel_cost,2023,140.0,140.0,140.0
+hard coal,fuel_cost,2024,87.0,87.0,87.0
+hard coal,fuel_cost,2025,63.0,63.0,63.0
+hard coal,fuel_cost,2030,63.0,63.0,63.0
+hard coal,fuel_cost,2035,63.0,63.0,63.0
+hard coal,fuel_cost,2040,63.0,63.0,63.0
+hard coal,fuel_cost,2045,63.0,63.0,63.0
+hard coal,fuel_cost,2050,63.0,63.0,63.0
+lignite,co2_emissions,,0.4,0.4,0.4
+lignite,fuel_cost,2020,13.0,13.0,13.0
+lignite,fuel_cost,2021,14.0,14.0,14.0
+lignite,fuel_cost,2022,11.0,11.0,11.0
+lignite,fuel_cost,2023,16.0,16.0,16.0
+lignite,fuel_cost,2024,13.0,13.0,13.0
+lignite,fuel_cost,2025,13.0,13.0,13.0
+lignite,fuel_cost,2030,13.0,13.0,13.0
+lignite,fuel_cost,2035,13.0,13.0,13.0
+lignite,fuel_cost,2040,13.0,13.0,13.0
+lignite,fuel_cost,2045,13.0,13.0,13.0
+lignite,fuel_cost,2050,13.0,13.0,13.0
+natural gas,co2_emissions,,0.2,0.2,0.2
+natural gas,fuel_cost,2020,110.0,110.0,110.0
+natural gas,fuel_cost,2021,190.0,190.0,190.0
+natural gas,fuel_cost,2022,440.0,440.0,440.0
+natural gas,fuel_cost,2023,370.0,370.0,370.0
+natural gas,fuel_cost,2024,260.0,260.0,260.0
+natural gas,fuel_cost,2025,140.0,140.0,140.0
+natural gas,fuel_cost,2030,140.0,140.0,140.0
+natural gas,fuel_cost,2035,140.0,140.0,140.0
+natural gas,fuel_cost,2040,210.0,210.0,210.0
+natural gas,fuel_cost,2045,210.0,210.0,210.0
+natural gas,fuel_cost,2050,210.0,210.0,210.0
